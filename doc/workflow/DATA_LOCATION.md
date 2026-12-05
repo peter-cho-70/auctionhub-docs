@@ -17,9 +17,10 @@
 | 브라우저 IndexedDB `auctionflow-backups` | 물건 데이터 **백업**(자동·수동, JSON). 자동 최근 10개·수동 최근 20개. 사진·PDF 파일은 미포함 | 백업 목록의 삭제 / 「처음부터 새로 시작」 |
 | 이 컴퓨터 `private/backups/*.json.gz` | ★ 물건 데이터 **디스크 백업**(gzip). 앱 열 때·변경 15초 뒤·삭제 직전에 저장(같은 내용은 건너뜀). 저장할 때마다 최신 5개만 남기고 나머지는 삭제. `peak.json.gz`는 물건이 가장 많았던 시점으로 정리에서 제외 | 폴더에서 파일 삭제(앱은 지우지 않음) |
 | 브라우저 IndexedDB `auctionflow-remodeling-images` | 리모델링 참고 사진 | 「처음부터 새로 시작」 |
-| 브라우저 localStorage — 설정 | `auctionflow:ui-settings`(화면 설정), `:screening-settings`(스크리닝 기준), `:news-settings`·`:news-cache`·`:news-scraps`(경매 소식), `:activity-log`·`:usage-log`(변동·사용 기록), `auctionflow-theme` 등 | 설정 화면의 각 「처음으로」, 기록 지우기 |
+| 브라우저 localStorage — 설정 | `auctionflow:ui-settings`(화면 설정), `:screening-settings`(스크리닝 기준), `:news-settings`·`:news-cache`·`:news-scraps`(경매 소식), `:activity-log`·`:usage-log`(변동·사용 기록), `:investor-profile`(내 투자 조건·④ 목표), `:g0-target`·`:g0-guards`(G0 입력·지킴선), `:enrich-settings`·`:enrich-ledger`(자동 보강 설정·기록), `auctionflow-theme` 등 | 설정 화면의 각 「처음으로」, 기록 지우기 |
 | 이 컴퓨터 `private/collector/taein-media/<키>/` | 태인 상세에서 받은 사진·그래프·문서 5종 PDF·인쇄본 | 물건 「완전 삭제」, 「처음부터 새로 시작」 |
 | 이 컴퓨터 `private/collector/downloads/<사건번호>/` | 보스옥션 문서 수집분 | 위와 같음 |
+| 이 컴퓨터 `private/collector/naver-land/` + 지역자료 `네이버매물-*` | 네이버 주변 매물 조회 원본(동별)과 지역자료 md. 수익 등급·입찰가 산정의 대전·세종 밖 월세 시세로 쓰임 | 파일 삭제(지역자료 다시 갱신하면 생성) |
 | 이 컴퓨터 `private/collector/data/` | 검색 결과 목록(`taein-latest.json`, 대법원 목록 등) | 파일 삭제(다시 검색하면 생성) |
 | git 저장소 | 코드와 `docs/`만. **물건 데이터·수집 원본은 포함되지 않는다**(`/private/`는 `.gitignore`) | — |
 
